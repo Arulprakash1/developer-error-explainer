@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  min-height: 100vh;
+  background-color: #0d1117; /* dark dev background */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+
+/* Main Card */
+.app-container {
+  max-width: 720px;
+  width: 100%;
+  margin: 80px 16px;
+  padding: 28px;
+  background-color: #ffffff;   /* ✅ LIGHT CARD */
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  color: #1f2933;              /* DARK TEXT */
+}
+
+
+/* Title */
+.app-title {
+  margin-bottom: 6px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.app-subtitle {
+  margin-bottom: 22px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* Textarea */
+textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  color: #111827;
+  resize: vertical;
+}
+
+textarea::placeholder {
+  color: #9ca3af;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+
+/* Output Box */
+.output-box {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f9fafb;   /* subtle contrast */
+  border-left: 5px solid #2563eb;
+}
+
+.output-box p {
+  margin: 6px 0;
+}
